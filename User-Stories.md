@@ -10,10 +10,21 @@ As a player, I want to chose where to place my ships so I can strategize and win
 
 ***
 
-2. As a developer I would like for each ship to be its own class that inherits from the Ship class to make code easier to maintain
-
+As a player, I want to play against an AI that attacks me and places their ships in different places so that winning requires different inputs each time.
+* Enemy ships will not be be displayed on the board.
+* Enemy can attack the player at any location.
+* Attack will result in a miss or hit and will be displayed on the board
+1. Place player's ships.
+2. Begin the game by clicking on any square of the opponents board.
+     1. Check that the attack was on a valid location.
+     2. Check the result of the attack and if it is displayed on the board.
+3. Enemy will now do an attack
+     1. Checking is the same as step 2.
+4. Check it is the players turn to attack 
+5. After the game is done, reset, follow steps 1-2 and check that the enemy placed a ship in a different location. 
 ***
 
-3. As a player, I want to play against an AI that attacks me and places their ships in different places so that winning requires different inputs each time.
+2. As a developer I would like for each ship to be its own class that inherits from the Ship class to make code easier to maintain
+
 
 ***
