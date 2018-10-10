@@ -1,4 +1,3 @@
-# User stories
 As a player, I want to chose where to place my ships so I can strategize and win
 * Ships will be distinguishable in open water.
 * Ships can be placed horizontally or vertically.
