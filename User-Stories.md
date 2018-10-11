@@ -25,10 +25,13 @@ As a player, I want to play against an AI that attacks me and places their ships
 
 ***
 
-As a developer I would like for each ship to be its own class that inherits from the Ship class to make code easier to maintain,
+As a developer, I would like for each ship to be its own class that inherits from the Ship class to make code easier to maintain,
 * Each ship will have its own characteristics such as its type of ship and size. 
 1. Placing a ship will display its appropriate size
     1. Check for error placements with the size of the ship.
 2. Check each game board holds the values and locations of each ship.
 
 ***
+
+As a developer, I would like to hold the contents of each player's ships and their coordinates so each player can attack one another.
+* 
