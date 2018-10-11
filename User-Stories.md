@@ -34,4 +34,11 @@ As a developer, I would like for each ship to be its own class that inherits fro
 ***
 
 As a developer, I would like to hold the contents of each player's ships and their coordinates so each player can attack one another.
-* 
+* Each ship will be held in an array, and in each ship it will have the coordinates of where they are located.
+* Each attack will be held in an array so that the board can display what was a hit and miss.
+1. Randomly place ships around the board.
+    1. Check the coordinates of the ship are the same from what was clicked and what's held in the array.
+2. Randomly attack the opponents board.
+    1. Check the coordinates of each attack are the same from what was clicked and what's held in the array.
+    2. Check the board is showing the attacks and misses.
+3. Check that the game ends when all the ships on either side have been destroyed. 
