@@ -8,8 +8,12 @@ The program can be run efficiently, there are few pauses during the game, and al
 
 **3. Memorability: When users return to the design after a period of not using it, how easily can they reestablish proficiency?**
 
+We have a very responsive design that will draw users to our battleship program. There will be no problem with memorability because our product is the best on the market.
 
 **4. Errors: How many errors do users make, how severe are these errors, and how easily can they recover from the errors?**
 
+Errors are fairly common, which is why we have removed the intrusive messages and placed them to the side so that users do not have to constantly press the okay button after each error. Additionally the error messages have been expanded upon, and actually explain what the issue encountered means. This allows the user to try and continue while avoiding those types of errors in the future.
 
 **5. Satisfaction: How pleasant is it to use the design?**
+
+The design is very satisfying, the colors are pleasant, and not too overwhelming, but the atmosphere of the webpage makes you feel like you are playing a real game of battleship. Additionally, the clever design implemented in the beginning and the attack stages of the game allow the user to focus on the strategic elements of their play, opposed to worrying about what the opponents' moves could be.
