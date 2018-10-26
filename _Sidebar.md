@@ -3,6 +3,7 @@
 * [Target Platform and User](https://github.com/cs361fall2018/project-team17/wiki/Target-Platform-and-User)
 * [User Stories](https://github.com/cs361fall2018/project-team17/wiki/User-Stories)
 * [Design](https://github.com/cs361fall2018/project-team17/wiki/Design)
+  * [Final Design](https://github.com/cs361fall2018/project-team17/wiki/Final-Design)
   * [Top 3 Designs](https://github.com/cs361fall2018/project-team17/wiki/Top-3-Designs)
   * [Arnav's Designs](https://github.com/cs361fall2018/project-team17/wiki/Arnav's-Designs)
   * [Austin's Designs](https://github.com/cs361fall2018/project-team17/wiki/Austin---Designs)
