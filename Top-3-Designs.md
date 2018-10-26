@@ -1,0 +1,3 @@
+![](https://github.com/cs361fall2018/project-team17/blob/master/UI%20design/Design2.png)
+![Greg Designs](https://vcqffq.by.files.1drv.com/y4mq6fJd4bWn6vbrEJOIV779AWrXFEWuFQ-1EdGtd-2UTo7IfXcwloeSzclDGL36IFaCPJx1jxtwW-5dF3HrUocMBpnAC-aXPgsgWc3z1hWmtmNI_6q7yvvKgqv9od4Qb9PJ0XHL3NiD4k1hg3d7l0y6EmOBKb84ku7B-kMh20icR5g2yEblogUe_rb58Nk-cNhRHen6P2Q9D5AgsUTyYLr5w?width=4350&height=3390&cropmode=none)
+![Jakob design 1](https://user-images.githubusercontent.com/32377562/47471481-4c157480-d7bf-11e8-8630-f765552a9e29.png)
