@@ -1,5 +1,6 @@
 * [Home](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)
 * [Definition of Done](https://github.com/cs361fall2018/project-team17/wiki/Definition-of-Done)
+* [Five Quality Components of Usability](https://github.com/cs361fall2018/project-team17/wiki/5-quality-components-of-usability)
 * [Target Platform and User](https://github.com/cs361fall2018/project-team17/wiki/Target-Platform-and-User)
 * [User Stories](https://github.com/cs361fall2018/project-team17/wiki/User-Stories)
 * [Design](https://github.com/cs361fall2018/project-team17/wiki/Design)
