@@ -4,7 +4,7 @@ The design is easy to learn, with clearly labeled instructions and non-intrusive
 
 **2. Efficiency: Once users have learned the design, how quickly can they perform tasks?**
 
-
+The program can be run efficiently, there are few pauses during the game, and all intrusive error messages have been reassigned to non-intrusive locations. The colors are clear against the background of the image, and it only takes a single glance to understand the game-state. There is even a play again button at the end, so that users don't have to refresh the page to play.
 
 **3. Memorability: When users return to the design after a period of not using it, how easily can they reestablish proficiency?**
 
