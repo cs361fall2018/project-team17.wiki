@@ -4,6 +4,31 @@ As a player, I want a larger variety in the type of ships that can be played, so
 * For the Destroyer and the Battleship, the captains quarters will be protected meaning that it will take two hit, one to breaks the protection and another to hit the captain quarters.
 * While the Minesweeper will only take one. 
 
+Testing:
+![The base game](https://github.com/cs361fall2018/project-team17/blob/master/UI%20design/CaptainsQuarters.JPG)
+
+The captains quarters does not change the start screen of the game.
+
+![The base game after placing ships.](https://github.com/cs361fall2018/project-team17/blob/master/UI%20design/CaptainsQuarters1.JPG)
+
+Again, the captains quarters does not change any of the ship placement or board state at the start. This is because captains quarters are only visible when attacking the specific captains quarter square on the battleship or destroyer on the enemy board. 
+
+![The game state after finding all the ships](https://github.com/cs361fall2018/project-team17/blob/master/UI%20design/CaptainsQuarters2.JPG)
+
+As you can see all enemy ships are visible on the enemy board, and each ship square has been attacked once. Destroyed squares appear as darker shade of red while captains quarters with only one hit appear as a lighter shade of red. Note that the captains quarters are not displayed on the Minesweeper because they are not protected. Also note that Minesweepers still contain captains quarters and can be destroyed in one hit.
+
+![The game state after the captains quarters on the destroyer has been hit](https://github.com/cs361fall2018/project-team17/blob/master/UI%20design/CaptainsQuarters3.JPG)
+
+As you can see, hitting the captains quarters a second time will change the color of that square to be 'destroyed' and will destroy the entire ship, even if all the ships' squares haven't been hit.
+
+![A new game state with an unknown ship with one hit to its captains' quarters](https://github.com/cs361fall2018/project-team17/blob/master/UI%20design/CaptainsQuarters4.JPG)
+
+Again, as you can see here, a ship with one 'destroyed' square and one captains quarters hit is still alive.
+
+![The game state one turn later with another hit to the captains quarters](https://github.com/cs361fall2018/project-team17/blob/master/UI%20design/CaptainsQuarters5.JPG)
+
+One turn later, after hitting the captains quarters again, the entire ship has been destroyed.
+
 ***
 
 As a player, I would like to have more options for attacking the opponent to provide more strategy while playing the game.
