@@ -27,4 +27,4 @@ As you can see, one sonar pulse has been placed, however no ships have been foun
 
 ![Image 4, The second sonar pulse has been placed, two ships are revealed.](https://github.com/cs361fall2018/project-team17/blob/master/UI%20design/Capture4.JPG)
 
-I used the second sonar pulse, and it revealed two ships. As you can see two ships are uniform, so no captains quarters are revealed.
+I used the second sonar pulse, and it revealed two ships. As you can see two ships are uniform, so no captains quarters are revealed. Notice that the place sonar button has disappeared, so the user may not use more than two sonar pulses.
