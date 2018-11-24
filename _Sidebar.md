@@ -5,6 +5,7 @@
 * [User Stories](https://github.com/cs361fall2018/project-team17/wiki/User-Stories)
   * [Sprint 1](https://github.com/cs361fall2018/project-team17/wiki/Sprint-1-User-Stories)
   * [Sprint 3](https://github.com/cs361fall2018/project-team17/wiki/Sprint-3-User-Stories)
+  * [Sprint 4](https://github.com/cs361fall2018/project-team17/wiki/Sprint-4-User-Stories)
 * [Design](https://github.com/cs361fall2018/project-team17/wiki/Design)
   * [Final Design](https://github.com/cs361fall2018/project-team17/wiki/Final-Design)
   * [Top 3 Designs](https://github.com/cs361fall2018/project-team17/wiki/Top-3-Designs)
