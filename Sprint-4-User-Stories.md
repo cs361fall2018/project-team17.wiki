@@ -19,7 +19,11 @@ As a player, I want to have a new type of weapon to add more complexity to how t
 * This means that this weapon will be the only way to take out a submarine that is underwater
 * This weapon will also be able to take out both a ship on the surface and the submarine that may be below it.
 * This weapon will only unlock once the player has sunk one of the other player's ships and replace the normal weapon
-
+Testing:
+![](https://github.com/cs361fall2018/project-team17/blob/master/UI%20design/Space%20Laser%201.JPG)
+As you can see the player has placed a minsweeper and destroyer on the top line horizontally and a battleship on the second line horizontally. Underneath these two lines of ships is a submarine.
+![](https://github.com/cs361fall2018/project-team17/blob/master/UI%20design/Space%20Laser%202.JPG)
+After the user destroys the first ship, a message shows up, explaining the usage of the space laser and replaces the normal attack with a "space laser" the attacks made by the space laser show up a shade darker than a normal attack. Players may also attack squares that they have attacked previously to check for submerged submarines.
 ***
 As a player, I would like to be able to move my feet so that I can better strategize against the opponent.
 * The player will now be able to move all their ships one position
