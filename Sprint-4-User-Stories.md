@@ -3,7 +3,15 @@ As a player, I want a new ship that is more complicated as to add more complexit
 * This ship will be able to be placed under the any other ship
 * It will take up 5 blocks of space the captains quarters in red shown below
 ![](https://cs361fall2018.github.io/images/submarine.png)
-
+Testing:
+![](https://github.com/cs361fall2018/project-team17/blob/master/UI%20design/Submarine1.JPG)
+As visible in the image above, submarines may now be placed. They have a button like all the other ships. There is no order to ship placement, and you may now place four ships instead of three.
+![](https://github.com/cs361fall2018/project-team17/blob/master/UI%20design/Submarine3.JPG)
+Submarines may be placed like normal ships, on the surface. In this mode they may be attacked from the start just like any other ship.
+![](https://github.com/cs361fall2018/project-team17/blob/master/UI%20design/Submarine4.JPG)
+Submarines may also be placed in 'submerged' mode, where they may overlap with other ships. Submerged submarines may not be attacked by normal attacks, they can only be hit by special weapons which will be explained in the next user story.
+![](https://github.com/cs361fall2018/project-team17/blob/master/UI%20design/Submarine5.JPG)
+As you can see the captains quarters are at the head of the submarine as shown in the earlier graphic.
 ***
 
 As a player, I want to have a new type of weapon to add more complexity to how the game is played.
