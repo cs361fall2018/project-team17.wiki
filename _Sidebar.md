@@ -14,7 +14,7 @@
   * [Greg's Designs](https://github.com/cs361fall2018/project-team17/wiki/Greg-Designs)
   * [Jakob's Designs](https://github.com/cs361fall2018/project-team17/wiki/Jakob's-Designs)
 * [UML Diagrams](https://github.com/cs361fall2018/project-team17/wiki/UML-Diagrams)
-  * [Austin's Class Diagram (Before)]()
+  * [Austin's Class Diagram (Before)](https://github.com/cs361fall2018/project-team17/wiki/Austin-UML-Design-(before))
   * [Jakob's Class Diagram (After)](https://github.com/cs361fall2018/project-team17/wiki/Jakob-UML:-Class-Diagram-(after))
   * [Greg's State Diagram (After)](https://github.com/cs361fall2018/project-team17/wiki/GregUML-StateDiagram)
   * [Arnav's Sequence Diagram (After)]()
