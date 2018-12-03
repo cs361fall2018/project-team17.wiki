@@ -1,0 +1,1 @@
+![](https://github.com/cs361fall2018/project-team17/blob/master/UI%20design/Capture.PNG)
