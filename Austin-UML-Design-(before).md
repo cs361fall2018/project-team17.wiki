@@ -1,1 +1,1 @@
-![](https://github.com/cs361fall2018/project-team17/blob/master/UML/UML_Before.pdf)
+![](UML/UML_Before.pdf)
