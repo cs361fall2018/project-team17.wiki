@@ -1,1 +1,1 @@
-![](https://github.com/cs361fall2018/project-team17/blob/master/UI%20design/UML%20SEQUENCE%20DIAGRAM(2).png)
+![](https://github.com/cs361fall2018/project-team17/blob/master/UI%20design/UML%20SEQUENCE%20DIAGRAM(1).png)
